@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables (contains DATABASE_URL, EMBEDDING_URL)
+.env
+
+# Linter/type checker caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Score calibration data (generated at runtime)
+.lilith_score_calibration.json
